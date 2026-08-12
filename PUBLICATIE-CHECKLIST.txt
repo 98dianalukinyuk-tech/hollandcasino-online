@@ -1,0 +1,9 @@
+Holland Casino — Lage Landen Atelier
+
+1. Marken-/merkgebruik en alle juridische teksten professioneel controleren.
+2. Adres, openingstijden, exploitant, vergunning, werkelijk aanbod, horeca en toegankelijkheid bevestigen.
+3. Placeholderdomein vervangen; canonical, Open Graph, sitemap en JSON-LD opnieuw controleren.
+4. noindex,nofollow pas verwijderen na volledige inhoudelijke controle.
+5. Formulier alleen publiceren met veilige ontvanger, bewaartermijn en spambeveiliging.
+6. Leeftijd, OASIS/Cruks en onafhankelijke hulp vlak voor publicatie controleren.
+7. Fotografie is fictieve conceptsfeer en mag niet als bewijs van een vestiging worden gepresenteerd.
